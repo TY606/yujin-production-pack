@@ -1,0 +1,1013 @@
+开始 战场争夺 01-轨道港货舱区
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染12920 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 647, in do_element
+    save(render(m, e, kind), os.path.join(edir, "主图", kind + ".jpg")); n += 1
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 443, in render
+    draw_shape(d, m, e, W/2-140, yy, scale*0.62, mode, rng, sub=s)
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 324, in draw_shape
+    d.rectangle([px-30, deck_y+40, px+30, base], fill=None if topo else shade(cf,0.65),
+  File "/usr/lib/python3/dist-packages/PIL/ImageDraw.py", line 303, in rectangle
+    self.draw.draw_rectangle(xy, fill, 1)
+ValueError: y1 must be greater than or equal to y0
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 744, in <module>
+    do_map(m)
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 690, in do_map
+    for eid, n in ex.map(do_element, [(m, e, map_dir) for e in elems], chunksize=2):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+ValueError: y1 must be greater than or equal to y0
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+  02-熔核裂谷工厂 E030 done
+  02-熔核裂谷工厂 E060 done
+  02-熔核裂谷工厂 E090 done
+  02-熔核裂谷工厂 E120 done
+  02-熔核裂谷工厂 E150 done
+  02-熔核裂谷工厂 E180 done
+战场争夺/02-熔核裂谷工厂: 元素190 新渲染11476 图文件16768 总文件18686
+开始 战场争夺 03-澜渊海港
+  03-澜渊海港 E030 done
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+  02-熔核裂谷工厂 E030 done
+  02-熔核裂谷工厂 E060 done
+  02-熔核裂谷工厂 E090 done
+  02-熔核裂谷工厂 E120 done
+  02-熔核裂谷工厂 E150 done
+  02-熔核裂谷工厂 E180 done
+战场争夺/02-熔核裂谷工厂: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 03-澜渊海港
+  03-澜渊海港 E030 done
+  03-澜渊海港 E060 done
+RENDER_FAIL E084 支撑柱组 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 台面结构 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E089 台面结构 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E087 台面结构 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E084 支撑柱组 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E085 边缘灯带 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E095 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E091 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E093 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E097 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 655, in do_element
+    with open(os.path.join(sdir, "参数卡.md"), "w") as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/战场争夺/03-澜渊海港/元素层/E084-C指挥塔区·停机坪平台01/子件拆分/03-支撑柱组/参数卡.md'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 746, in <module>
+    do_map(m)
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 692, in do_map
+    for eid, n in ex.map(do_element, [(m, e, map_dir) for e in elems], chunksize=2):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/战场争夺/03-澜渊海港/元素层/E084-C指挥塔区·停机坪平台01/子件拆分/03-支撑柱组/参数卡.md'
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+  02-熔核裂谷工厂 E030 done
+  02-熔核裂谷工厂 E060 done
+  02-熔核裂谷工厂 E090 done
+  02-熔核裂谷工厂 E120 done
+  02-熔核裂谷工厂 E150 done
+  02-熔核裂谷工厂 E180 done
+战场争夺/02-熔核裂谷工厂: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 03-澜渊海港
+  03-澜渊海港 E030 done
+  03-澜渊海港 E060 done
+  03-澜渊海港 E090 done
+RENDER_FAIL E098 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E098 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E099 涂层标识 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 侧翼板 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E119 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+  02-熔核裂谷工厂 E030 done
+  02-熔核裂谷工厂 E060 done
+  02-熔核裂谷工厂 E090 done
+  02-熔核裂谷工厂 E120 done
+  02-熔核裂谷工厂 E150 done
+  02-熔核裂谷工厂 E180 done
+战场争夺/02-熔核裂谷工厂: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 03-澜渊海港
+  03-澜渊海港 E030 done
+  03-澜渊海港 E060 done
+  03-澜渊海港 E090 done
+RENDER_FAIL E098 顶部压条 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E098 顶部压条 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 侧翼板 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E098 顶部压条 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 顶部压条 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 顶部压条 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 侧翼板 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 侧翼板 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 侧翼板 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E107 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E111 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E103 锚固脚 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E113 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 侧翼板 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E105 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E101 锚固脚 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E115 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E117 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E109 掩体主体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 654, in do_element
+    try: save(render(m, e, kind, sub=s), os.path.join(sdir, kind + ".jpg")); n += 1
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 557, in save
+    img.save(path, "JPEG", quality=82)
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 2430, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/战场争夺/03-澜渊海港/元素层/E098-B潜艇坞·掩体工事07/子件拆分/02-顶部压条/06-白膜正面.jpg'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 655, in do_element
+    except Exception as ex: print("RENDER_FAIL", e["id"], s, kind, repr(ex), flush=True)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 747, in <module>
+    do_map(m)
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 693, in do_map
+    for eid, n in ex.map(do_element, [(m, e, map_dir) for e in elems], chunksize=2):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+OSError: [Errno 122] Disk quota exceeded
+开始 战场争夺 01-轨道港货舱区
+  01-轨道港货舱区 E030 done
+  01-轨道港货舱区 E060 done
+  01-轨道港货舱区 E090 done
+  01-轨道港货舱区 E120 done
+  01-轨道港货舱区 E150 done
+  01-轨道港货舱区 E180 done
+战场争夺/01-轨道港货舱区: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 02-熔核裂谷工厂
+  02-熔核裂谷工厂 E030 done
+  02-熔核裂谷工厂 E060 done
+  02-熔核裂谷工厂 E090 done
+  02-熔核裂谷工厂 E120 done
+  02-熔核裂谷工厂 E150 done
+  02-熔核裂谷工厂 E180 done
+战场争夺/02-熔核裂谷工厂: 元素190 新渲染0 图文件16768 总文件18686
+开始 战场争夺 03-澜渊海港
+  03-澜渊海港 E030 done
+  03-澜渊海港 E060 done
+  03-澜渊海港 E090 done
+  03-澜渊海港 E120 done
+  03-澜渊海港 E150 done
+  03-澜渊海港 E180 done
+战场争夺/03-澜渊海港: 元素185 新渲染6688 图文件16328 总文件18196
+开始 搜打撤 01-沉没都市废墟
+RENDER_FAIL E010 基座裙边 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E014 基座裙边 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E016 屋顶设备 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E019 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E016 屋顶设备 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E019 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E017 主体结构 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E021 主体墙体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 01-效果单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 02-白膜单体 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E023 主体墙体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 03-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E025 主体墙体 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 04-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 05-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 06-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 07-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 08-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 09-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 10-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 11-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 12-效果爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 13-白膜爆炸拆解 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 14-材质配色 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 15-灯光规格 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 16-剖面图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 17-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 18-UV展开图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 19-LOD规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 20-碰撞规格图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 21-位置对照图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 01-效果正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 02-效果左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 03-效果背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 04-效果右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 05-效果俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 06-白膜正面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 07-白膜左侧 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 08-白膜背面 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E027 主体结构 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 09-白膜右前45 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 10-白膜俯视 OSError(122, 'Disk quota exceeded')
+RENDER_FAIL E029 主体结构 11-拓扑布线图 OSError(122, 'Disk quota exceeded')
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 263, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 212, in _process_chunk
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 664, in do_element
+    os.makedirs(mdir, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/搜打撤/01-沉没都市废墟/元素层/E010-双子塔区·高层住宅楼08/材质PBR拆分/02-玻璃幕墙青'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 747, in <module>
+    do_map(m)
+  File "/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/_scripts/gen_maps.py", line 693, in do_map
+    for eid, n in ex.map(do_element, [(m, e, map_dir) for e in elems], chunksize=2):
+  File "/usr/lib/python3.12/concurrent/futures/process.py", line 642, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-maps-new3/工程包/搜打撤/01-沉没都市废墟/元素层/E010-双子塔区·高层住宅楼08/材质PBR拆分/02-玻璃幕墙青'
