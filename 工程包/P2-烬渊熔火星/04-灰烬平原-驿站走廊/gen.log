@@ -1,0 +1,39 @@
+done E004
+done E003
+done E002
+done E001
+done E007
+done E006
+done E008
+done E005
+done E009
+done E011
+done E010
+done E012
+done E013
+done E015
+done E016
+done E014
+done E017
+done E018
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/hatch/workspace/proactivity/yujin-planets-new3/工程包/P2-烬渊熔火星/04-灰烬平原-驿站走廊/gen.py", line 259, in element_images
+    save(tim,os.path.join(md,f"{ch}.png"))
+  File "/home/hatch/workspace/proactivity/yujin-planets-new3/工程包/P2-烬渊熔火星/04-灰烬平原-驿站走廊/gen.py", line 65, in save
+    im.save(path,optimize=False)
+  File "/usr/lib/python3/dist-packages/PIL/Image.py", line 2430, in save
+    fp = builtins.open(filename, "w+b")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 122] Disk quota exceeded: '/home/hatch/workspace/proactivity/yujin-planets-new3/工程包/P2-烬渊熔火星/04-灰烬平原-驿站走廊/03-元素层/E020-补给穹顶市集/材质包/灰烬混凝土/Emissive.png'
+"""object address  : 0x7ea223a4a7c0
+object refcount : 5
+object type     : 0xa35e80
+object type name: OSError
+object repr     : OSError(122, 'Disk quota exceeded')
+lost sys.stderr
+
