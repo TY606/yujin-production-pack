@@ -1,0 +1,8 @@
+MISSING design /home/hatch/workspace/proactivity/yujin-planets-new3/工程包/01-熔火星球/01-星球本体.webp
+MISSING design /home/hatch/workspace/proactivity/yujin-planets-new3/工程包/01-熔火星球/02-大区场景-熔岩海港.webp
+MISSING design /home/hatch/workspace/proactivity/yujin-planets-new3/工程包/01-熔火星球/06-区域划分图.png
+Traceback (most recent call last):
+  File "/home/hatch/workspace/proactivity/yujin-planets-new3/工程包/P2-烬渊熔火星/02-熔岩海港-赤潮港/build_index.py", line 42, in <module>
+    <style>body{background:#141014;color:#f5eee8;font-family:sans-serif} .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px} .card{background:#241a1e;padding:10px;border:1px solid #ff6e28} img{width:100%}</style>
+                ^^^^^^^^^^
+NameError: name 'background' is not defined
